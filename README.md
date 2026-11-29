@@ -3,15 +3,8 @@
 Aplikasi web sederhana untuk mengelola katalog produk, dibuat dengan **React** dan **Vite**.
 Dikerjakan sebagai Tugas 7 mata kuliah Pengembangan Aplikasi Web.
 
-- **Nama:** Nama Kamu
-- **NIM:** 123456789
-- **Demo:** https://react.domainkamu.fun
-- **Repository:** https://github.com/USERNAME/tugas7-react
-
-## Tampilan
-
-![Tampilan desktop](screenshots/desktop.png)
-![Tampilan mobile](screenshots/mobile.png)
+- **Nama:** Raihan Dwiyuga Fadilah
+- **NIM:** 1247050075
 
 ## Fitur
 
